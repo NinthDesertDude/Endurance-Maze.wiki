@@ -1,1 +1,2 @@
-Welcome to the Endurance-Maze wiki!
+Click here for [playing instructions](https://github.com/NinthDesertDude/Endurance-Maze/wiki/Player-notes)  
+Click here for [developer notes](https://github.com/NinthDesertDude/Endurance-Maze/wiki/Developer-notes)
